@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>First Month Survival Guide – International Students in Magdeburg</title>
+  <meta name="description"
+    content="The ultimate first-month survival guide for international students arriving in Magdeburg, Germany. Covers housing, registration, transport, food, healthcare, social life, and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Progress Bar -->
+  <div class="progress-bar-container" id="progressContainer">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-brand">
+        <span class="brand-icon">🎓</span>
+        <span>Magdeburg Guide</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#overview" class="nav-link">Overview</a></li>
+        <li><a href="#timeline" class="nav-link">Timeline</a></li>
+        <li><a href="#essentials" class="nav-link">Essentials</a></li>
+        <li><a href="#living" class="nav-link">Living</a></li>
+        <li><a href="#checklist" class="nav-link">Checklist</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+        <li><a href="#emergency" class="nav-link">Emergency</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="images/hero-magdeburg.png" alt="Magdeburg skyline illustration" />
+    </div>
+    <div class="particles" id="particles"></div>
+    <div class="container hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        Updated for 2026/27 Academic Year
+      </div>
+      <h1 class="reveal reveal-delay-1">Your First Month<br />in Magdeburg</h1>
+      <p class="reveal reveal-delay-2">The complete survival guide for international students. From Anmeldung to finding
+        your favorite Döner spot — everything you need to thrive in your new German home.</p>
+      <div class="hero-actions reveal reveal-delay-3">
+        <a href="#checklist" class="btn btn-primary">📋 Interactive Checklist</a>
+        <a href="#timeline" class="btn btn-secondary">📅 Week-by-Week Plan</a>
+      </div>
+      <div class="hero-stats reveal reveal-delay-4">
+        <div class="stat">
+          <div class="stat-number" id="countTopics">12+</div>
+          <div class="stat-label">Topics Covered</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number">30</div>
+          <div class="stat-label">Day Roadmap</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number">50+</div>
+          <div class="stat-label">Practical Tips</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Overview Quick Links -->
+  <section class="overview" id="overview">
+    <div class="container">
+      <span class="section-label reveal"><span class="dot"></span>Quick Navigation</span>
+      <h2 class="section-title reveal">Everything You Need to Know</h2>
+      <p class="section-subtitle reveal">Navigate your first month with confidence. Click any card to jump to that
+        section.</p>
+
+      <div class="overview-grid">
+        <a href="#registration" class="overview-card reveal"
+          style="--card-accent: #f59e0b; --icon-bg: rgba(245,158,11,0.15);">
+          <div class="card-icon" style="background: rgba(245,158,11,0.15);">📝</div>
+          <h3>Registration</h3>
+          <p>Anmeldung, residence permit, university enrollment — the paperwork essentials.</p>
+        </a>
+        <a href="#housing" class="overview-card reveal reveal-delay-1"
+          style="--card-accent: #3b82f6; --icon-bg: rgba(59,130,246,0.15);">
+          <div class="card-icon" style="background: rgba(59,130,246,0.15);">🏠</div>
+          <h3>Housing</h3>
+          <p>Studentenwerk dorms, WG life, and tips for finding your perfect home.</p>
+        </a>
+        <a href="#finance" class="overview-card reveal reveal-delay-2"
+          style="--card-accent: #10b981; --icon-bg: rgba(16,185,129,0.15);">
+          <div class="card-icon" style="background: rgba(16,185,129,0.15);">💶</div>
+          <h3>Banking & Finance</h3>
+          <p>Open a German bank account, blocked account, and budget tips.</p>
+        </a>
+        <a href="#transport" class="overview-card reveal reveal-delay-3"
+          style="--card-accent: #a78bfa; --icon-bg: rgba(167,139,250,0.15);">
+          <div class="card-icon" style="background: rgba(167,139,250,0.15);">🚋</div>
+          <h3>Transport</h3>
+          <p>Semester ticket, tram system, cycling culture, and getting around.</p>
+        </a>
+        <a href="#food" class="overview-card reveal" style="--card-accent: #f97316; --icon-bg: rgba(249,115,22,0.15);">
+          <div class="card-icon" style="background: rgba(249,115,22,0.15);">🛒</div>
+          <h3>Food & Shopping</h3>
+          <p>Supermarkets, Mensa, halal/Asian stores, and Sunday shopping rules.</p>
+        </a>
+        <a href="#health" class="overview-card reveal reveal-delay-1"
+          style="--card-accent: #ec4899; --icon-bg: rgba(236,72,153,0.15);">
+          <div class="card-icon" style="background: rgba(236,72,153,0.15);">🏥</div>
+          <h3>Healthcare</h3>
+          <p>Health insurance, finding a doctor, pharmacy system, and emergencies.</p>
+        </a>
+        <a href="#social" class="overview-card reveal reveal-delay-2"
+          style="--card-accent: #06b6d4; --icon-bg: rgba(6,182,212,0.15);">
+          <div class="card-icon" style="background: rgba(6,182,212,0.15);">🤝</div>
+          <h3>Social Life</h3>
+          <p>Making friends, student clubs, events, and the buddy program.</p>
+        </a>
+        <a href="#apps" class="overview-card reveal reveal-delay-3"
+          style="--card-accent: #8b5cf6; --icon-bg: rgba(139,92,246,0.15);">
+          <div class="card-icon" style="background: rgba(139,92,246,0.15);">📱</div>
+          <h3>Useful Apps</h3>
+          <p>Must-have apps and websites for navigating German life.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline Section -->
+  <section class="timeline-section" id="timeline">
+    <div class="container">
+      <span class="section-label reveal"><span class="dot"></span>Week by Week</span>
+      <h2 class="section-title reveal">Your 30-Day Roadmap</h2>
+      <p class="section-subtitle reveal">A structured plan so you never feel lost. Follow this timeline and you'll be
+        settled in no time.</p>
+
+      <div class="timeline">
+        <!-- Week 1 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-day">Week 1 — Arrival & Paperwork</div>
+          <div class="timeline-content">
+            <h3>🛬 Land & Get Settled</h3>
+            <p>Your first week is all about the critical paperwork and getting oriented.</p>
+            <ul class="feature-list">
+              <li><span class="li-icon">📍</span> Move into your accommodation and do a condition report</li>
+              <li><span class="li-icon">📝</span> <strong>Anmeldung</strong> — Register your address at the Bürgerbüro
+                (bring passport, rental contract, landlord confirmation)</li>
+              <li><span class="li-icon">🏦</span> Open a German bank account (Sparkasse, Deutsche Bank, or online: N26,
+                Vivid)</li>
+              <li><span class="li-icon">📶</span> Get a German SIM card (Aldi Talk, Lidl Connect, or O2)</li>
+              <li><span class="li-icon">🎓</span> Complete university enrollment and get your student ID</li>
+              <li><span class="li-icon">🏥</span> Activate health insurance or provide proof to the university</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Week 2 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-day">Week 2 — Settling In</div>
+          <div class="timeline-content">
+            <h3>🏡 Make It Home</h3>
+            <p>With paperwork mostly done, it's time to make Magdeburg feel like home.</p>
+            <ul class="feature-list">
+              <li><span class="li-icon">🚋</span> Explore the tram system — your semester ticket covers all of
+                Magdeburg!</li>
+              <li><span class="li-icon">🛒</span> Find your nearest supermarkets (REWE, Lidl, Aldi, Netto)</li>
+              <li><span class="li-icon">🍽️</span> Try the Mensa (university cafeteria) — meals from €2-4!</li>
+              <li><span class="li-icon">📚</span> Get your library card and explore the university campus</li>
+              <li><span class="li-icon">🗺️</span> Walk around the city center: Alter Markt, Dom, Elbe river promenade
+              </li>
+              <li><span class="li-icon">🏪</span> Visit IKEA or local thrift stores (Möbelbörse) for essentials</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Week 3 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-day">Week 3 — Social & Academic</div>
+          <div class="timeline-content">
+            <h3>📖 Classes & Connections</h3>
+            <p>Lectures begin, and it's time to build your social network.</p>
+            <ul class="feature-list">
+              <li><span class="li-icon">🎉</span> Attend Orientation Week (O-Woche) events and campus tours</li>
+              <li><span class="li-icon">🤝</span> Join the Buddy Program or International Student Association</li>
+              <li><span class="li-icon">🏋️</span> Sign up for university sports (Hochschulsport) — free or very cheap!
+              </li>
+              <li><span class="li-icon">🗣️</span> Enroll in a German language course (Sprachenzentrum)</li>
+              <li><span class="li-icon">💻</span> Set up university email, VPN, Wi-Fi (eduroam), and LSF/Moodle</li>
+              <li><span class="li-icon">🍻</span> Visit a Stammtisch (regulars' table) or student bar</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Week 4 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-day">Week 4 — Thriving</div>
+          <div class="timeline-content">
+            <h3>🚀 You've Made It!</h3>
+            <p>By now you're practically a local. Fine-tune your routine and explore further.</p>
+            <ul class="feature-list">
+              <li><span class="li-icon">🎯</span> Apply for a residence permit if required (Ausländerbehörde)</li>
+              <li><span class="li-icon">💼</span> Look for student jobs (HiWi positions, Werkstudent)</li>
+              <li><span class="li-icon">🌳</span> Explore Elbauenpark, Stadtpark, or take a day trip to the Harz
+                mountains</li>
+              <li><span class="li-icon">📮</span> Set up mail forwarding if needed, notify Rundfunkbeitrag (TV tax)</li>
+              <li><span class="li-icon">🛡️</span> Consider liability insurance (Haftpflichtversicherung) — essential in
+                Germany!</li>
+              <li><span class="li-icon">🎭</span> Check out the theater, concerts, or weekend flea markets</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Registration & Paperwork -->
+  <section class="section-block" id="essentials">
+    <div class="container">
+      <span class="section-label reveal"><span class="dot"></span>The Essentials</span>
+      <h2 class="section-title reveal" id="registration">Registration & Paperwork</h2>
+      <p class="section-subtitle reveal">Germany loves its paperwork. Here's how to handle the most critical tasks
+        efficiently.</p>
+
+      <div class="alert-box warning reveal">
+        <span class="alert-icon">⚠️</span>
+        <div class="alert-content">
+          <h4>Don't Skip the Anmeldung!</h4>
+          <p>You must register your address within 14 days of moving in. This is legally required and you'll need the
+            confirmation (Meldebescheinigung) for everything — bank accounts, residence permits, and more.</p>
+        </div>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-card reveal">
+          <div class="card-header">
+            <div class="icon-circle" style="background: rgba(245,158,11,0.15);">📝</div>
+            <h4>Anmeldung (City Registration)</h4>
+          </div>
+          <ul>
+            <li><strong>Where:</strong> Bürgerbüro Magdeburg, Alter Markt 6</li>
+            <li><strong>What to bring:</strong> Passport, rental contract, Wohnungsgeberbestätigung (landlord
+              confirmation form)</li>
+            <li><strong>Book online:</strong> Make an appointment via magdeburg.de — walk-ins have long waits</li>
+            <li><strong>Cost:</strong> Free!</li>
+            <li><strong>Tip:</strong> Get multiple copies of the Meldebescheinigung — you'll need them everywhere</li>
+          </ul>
+        </div>
+
+        <div class="info-card reveal reveal-delay-1">
+          <div class="card-header">
+            <div class="icon-circle" style="background: rgba(239,68,68,0.15);">🛂</div>
+            <h4>Residence Permit (Non-EU Students)</h4>
+          </div>
+          <ul>
+            <li><strong>Where:</strong> Ausländerbehörde (Foreigners' Office)</li>
+            <li><strong>When:</strong> Apply before your visa expires — book early, slots fill up fast!</li>
+            <li><strong>Documents:</strong> Passport, Meldebescheinigung, enrollment certificate, health insurance
+              proof, financial proof, biometric photo</li>
+            <li><strong>Cost:</strong> ~€100 for the first permit</li>
+            <li><strong>Processing:</strong> 4-8 weeks — you'll get a Fiktionsbescheinigung while waiting</li>
+          </ul>
+        </div>
+
+        <div class="info-card reveal reveal-delay-2">
+          <div class="card-header">
+            <div class="icon-circle" style="background: rgba(59,130,246,0.15);">🎓</div>
+            <h4>University Enrollment</h4>
+          </div>
+          <ul>
+            <li><strong>Where:</strong> Studierendensekretariat (Student Office)</li>
+            <li><strong>Required:</strong> Admission letter, passport, health insurance proof, semester fee payment
+              confirmation</li>
+            <li><strong>Semester fee:</strong> ~€300-330 (includes semester ticket for public transport!)</li>
+            <li><strong>Student ID:</strong> Doubles as your transit pass and Mensa payment card</li>
+            <li><strong>Tip:</strong> Load your student ID at the Mensa terminal for cafeteria payments</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Banking & Finance -->
+  <section class="section-block" id="finance">
+    <div class="container">
+      <span class="section-label reveal"><span class="dot"></span>Money Matters</span>
+      <h2 class="section-title reveal">Banking & Finance</h2>
+      <p class="section-subtitle reveal">Getting your finances set up is one of the first things you should do after
+        arriving.</p>
+
+      <div class="info-grid">
+        <div class="info-card reveal">
+          <div class="card-header">
+            <div class="icon-circle" style="background: rgba(16,185,129,0.15);">🏦</div>
+            <h4>Traditional Banks</h4>
+          </div>
+          <p><strong>Sparkasse Magdeburg</strong> and <strong>Deutsche Bank</strong> are the most common. Free accounts
+            for students.</p>
+          <ul>
+            <li><strong>Bring:</strong> Passport, Meldebescheinigung, enrollment certificate</li>
+            <li><strong>EC card (Girocard):</strong> Widely accepted everywhere in Germany</li>
+            <li><strong>Cash is king:</strong> Many smaller shops don't accept cards — always have some cash!</li>
+            <li><strong>Tip:</strong> Sparkasse has the most ATMs in Magdeburg</li>
+          </ul>
+        </div>
+
+        <div class="info-card reveal reveal-delay-1">
+          <div class="card-header">
+            <div class="icon-circle" style="background: rgba(139,92,246,0.15);">📱</div>
+            <h4>Online Banks</h4>
+          </div>
+          <p>Open an account from your phone — perfect if you want to skip the paperwork.</p>
+          <ul>
+            <li><strong>N26:</strong> Free standard account, VISA debit, easy app</li>
+            <li><strong>Vivid Money:</strong> Cashback rewards, good for online shopping</li>
+            <li><strong>DKB:</strong> Free Visa card, great for travel</li>
+            <li><strong>Note:</strong> Some require German address; you may need Anmeldung first</li>
+          </ul>
+        </div>
+
+        <div class="info-card reveal reveal-delay-2">
+          <div class="card-header">
+            <div class="icon-circle" style="background: rgba(245,158,11,0.15);">💰</div>
+            <h4>Budget Guide (Monthly)</h4>
+          </div>
+          <p>Magdeburg is one of the most affordable university cities in Germany!</p>
+          <ul>
+            <li><strong>Rent:</strong> €200-350 (dorm) / €300-500 (private flat)</li>
+            <li><strong>Groceries:</strong> €150-200</li>
+            <li><strong>Transport:</strong> €0 (semester ticket!)</li>
+            <li><strong>Health insurance:</strong> ~€140-150/month (public, student rate)</li>
+            <li><strong>Phone/Internet:</strong> €10-20</li>
+            <li><strong>Total estimate:</strong> €600-900/month</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="alert-box tip reveal" style="margin-top: var(--space-md);">
+        <span class="alert-icon">💡</span>
+        <div class="alert-content">
+          <h4>Blocked Account (Sperrkonto)</h4>
+          <p>If you have a blocked account (required for many student visas), you can withdraw ~€934/month. Banks like
+            Expatrio, Fintiba, or Deutsche Bank handle these. Set up automatic monthly transfers to your regular German
+            bank account.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Housing & Transport Feature -->
+  <section class="section-block" id="living">
+    <div class="container">
+      <!-- Housing -->
+      <div class="feature-split reveal" id="housing">
+        <div class="feature-image">
+          <img src="images/student-life.png" alt="International students socializing in Magdeburg" />
+        </div>
+        <div class="feature-text">
+          <span class="section-label"><span class="dot"></span>Your New Home</span>
+          <h2>Housing in Magdeburg</h2>
+          <p>Finding a place to live is usually the first big task. Magdeburg offers great options at very reasonable
+            prices compared to other German cities.</p>
+          <ul class="feature-list">
+            <li>
+              <span class="li-icon">🏢</span>
+              <div><strong>Studentenwerk Dorms</strong> — Apply at studentenwerk-magdeburg.de. Rooms €200-350/month,
+                fully furnished, all-inclusive. Best value!</div>
+            </li>
+            <li>
+              <span class="li-icon">👥</span>
+              <div><strong>WG (Shared Apartment)</strong> — Popular among students. Find on wg-gesucht.de, eBay
+                Kleinanzeigen. €250-400/month.</div>
+            </li>
+            <li>
+              <span class="li-icon">🏠</span>
+              <div><strong>Private Apartment</strong> — More independence, higher cost. Check Immobilienscout24 or local
+                Facebook groups.</div>
+            </li>
+            <li>
+              <span class="li-icon">📋</span>
+              <div><strong>Important:</strong> Always get a Wohnungsgeberbestätigung (landlord confirmation) for your
+                Anmeldung. Sign a proper rental contract (Mietvertrag).</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Transport -->
+      <div class="feature-split reverse reveal" id="transport" style="margin-top: var(--space-xl);">
+        <div class="feature-image">
+          <img src="images/magdeburg-map.png" alt="Illustrated map of Magdeburg" />
+        </div>
+        <div class="feature-text">
+          <span class="section-label"><span class="dot"></span>Getting Around</span>
+          <h2>Transport & Mobility</h2>
+          <p>Magdeburg is compact and easy to navigate. Your semester ticket is your best friend — it covers everything!
+          </p>
+          <ul class="feature-list">
+            <li>
+              <span class="li-icon">🚋</span>
+              <div><strong>Trams & Buses (MVB)</strong> — The main public transport. Your semester ticket (included in
+                the semester fee) covers all routes. Check the MVB app for schedules.</div>
+            </li>
+            <li>
+              <span class="li-icon">🚲</span>
+              <div><strong>Cycling</strong> — Magdeburg is very bike-friendly! Buy a second-hand bike from eBay
+                Kleinanzeigen or the campus bike market. Always lock your bike securely!</div>
+            </li>
+            <li>
+              <span class="li-icon">🚆</span>
+              <div><strong>Regional Trains</strong> — Your semester ticket also works on regional trains in
+                Sachsen-Anhalt. Perfect for weekend trips to Halle, Leipzig, or the Harz!</div>
+            </li>
+            <li>
+              <span class="li-icon">🚗</span>
+              <div><strong>Long Distance</strong> — FlixBus for cheap intercity travel. DB (Deutsche Bahn) for trains.
+                BlaBlaCar for ridesharing.</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Food & Shopping -->
+  <section class="section-block" id="food">
+    <div class="container">
+      <span class="section-label reveal"><span class="dot"></span>Eat & Shop</span>
+      <h2 class="section-title reveal">Food & Shopping</h2>
+      <p class="section-subtitle reveal">From budget-friendly supermarkets to international food stores — here's your
+        food survival guide.</p>
+
+      <div class="alert-box danger reveal">
+        <span class="alert-icon">🚫</span>
+        <div class="alert-content">
+          <h4>Shops Are Closed on Sundays!</h4>
+          <p>Welcome to Germany! Nearly all shops (including supermarkets) are closed on Sundays and public holidays.
+            Only gas stations, some bakeries, and train station shops remain open. Always stock up on Saturday!</p>
+        </div>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-card reveal">
+          <div class="card-header">
+            <div class="icon-circle" style="background: rgba(249,115,22,0.15);">🛒</div>
+            <h4>Supermarkets</h4>
+          </div>
+          <ul>
+            <li><strong>Budget:</strong> Aldi, Lidl, Netto, Penny — best prices for everyday items</li>
+            <li><strong>Mid-range:</strong> REWE, Edeka — more variety and fresh produce</li>
+            <li><strong>Organic:</strong> Bio Company, DM (for health/beauty)</li>
+            <li><strong>Tip:</strong> Check weekly flyers (Prospekte) for deals. Bring your own bags!</li>
+            <li><strong>Pfand:</strong> Bottles have a deposit (€0.08-0.25). Return them at the supermarket machines!
+            </li>
+          </ul>
+        </div>
+
+        <div class="info-card reveal reveal-delay-1">
+          <div class="card-header">
+            <div class="icon-circle" style="background: rgba(236,72,153,0.15);">🌍</div>
+            <h4>International & Specialty Shops</h4>
+          </div>
+          <ul>
+            <li><strong>Asian stores:</strong> Asia Supermarkt on Große Diesdorfer Str. — rice, noodles, sauces, spices
+            </li>
+            <li><strong>Turkish/Arabic stores:</strong> Multiple around Hasselbachplatz — halal meat, spices, flatbread
+            </li>
+            <li><strong>Indian stores:</strong> Indian spices available at Asian markets and some Turkish shops</li>
+            <li><strong>Russian/Eastern European:</strong> Mix Markt — Eastern European specialties</li>
+            <li><strong>Weekly market:</strong> Alter Markt on Tuesdays and Thursdays — fresh produce, cheese, bread
+            </li>
+          </ul>
+        </div>
+
+        <div class="info-card reveal reveal-delay-2">
+          <div class="card-header">
+            <div class="icon-circle" style="background: rgba(6,182,212,0.15);">🍽️</div>
+            <h4>Eating Out (Budget-Friendly)</h4>
+          </div>
+          <ul>
+            <li><strong>Mensa:</strong> University cafeteria — full meals from €2-4! Multiple locations on campus</li>
+            <li><strong>Döner:</strong> Germany's unofficial national food — €4-6 for a massive kebab</li>
+            <li><strong>Bakeries:</strong> Grab a Brötchen (bread roll) for under €1. Try the Bäckerei for cheap lunch
+              options</li>
+            <li><strong>Happy Hours:</strong> Many restaurants near Hasselbachplatz have student deals</li>
+            <li><strong>Cooking at home:</strong> Always the cheapest option! Join a cooking group to share costs and
+              learn recipes</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Healthcare -->
+  <section class="section-block" id="health">
+    <div class="container">
+      <span class="section-label reveal"><span class="dot"></span>Stay Healthy</span>
+      <h2 class="section-title reveal">Healthcare & Insurance</h2>
+      <p class="section-subtitle reveal">Health insurance is mandatory for all students in Germany. Here's what you need
+        to know.</p>
+
+      <div class="info-grid">
+        <div class="info-card reveal">
+          <div class="card-header">
+            <div class="icon-circle" style="background: rgba(16,185,129,0.15);">🏥</div>
+            <h4>Health Insurance</h4>
+          </div>
+          <ul>
+            <li><strong>Public (Gesetzlich):</strong> TK, AOK, Barmer — ~€140-150/month for students. Best option!</li>
+            <li><strong>Private:</strong> Required only if you're over 30 or can't join public insurance</li>
+            <li><strong>EU students:</strong> EHIC card from your home country may be accepted — check with your
+              university</li>
+            <li><strong>Mandatory:</strong> You cannot enroll without health insurance proof!</li>
+            <li><strong>TK recommendation:</strong> Techniker Krankenkasse has great English-language support and a
+              user-friendly app</li>
+          </ul>
+        </div>
+
+        <div class="info-card reveal reveal-delay-1">
+          <div class="card-header">
+            <div class="icon-circle" style="background: rgba(59,130,246,0.15);">👨‍⚕️</div>
+            <h4>Finding a Doctor</h4>
+          </div>
+          <ul>
+            <li><strong>Hausarzt:</strong> General practitioner — register with one as soon as possible!</li>
+            <li><strong>Doctolib:</strong> Great app/website for finding English-speaking doctors and booking
+              appointments</li>
+            <li><strong>University health center:</strong> Basic health services available on campus</li>
+            <li><strong>Tip:</strong> Always call ahead (Termin vereinbaren). Walk-ins are possible but expect long
+              waits</li>
+            <li><strong>Emergency:</strong> Go to the Notaufnahme (emergency room) at Universitätsklinikum Magdeburg
+            </li>
+          </ul>
+        </div>
+
+        <div class="info-card reveal reveal-delay-2">
+          <div class="card-header">
+            <div class="icon-circle" style="background: rgba(245,158,11,0.15);">💊</div>
+            <h4>Pharmacies (Apotheke)</h4>
+          </div>
+          <ul>
+            <li><strong>Prescription meds:</strong> Bring your prescription from the doctor, pay a small co-pay (€5-10)
+            </li>
+            <li><strong>Over-the-counter:</strong> Common meds (Ibuprofen, paracetamol) are only sold at pharmacies, not
+              supermarkets!</li>
+            <li><strong>Night pharmacy:</strong> At least one pharmacy is always on rotation for after-hours needs</li>
+            <li><strong>Online:</strong> shop-apotheke.com and DocMorris for ordering medications online</li>
+            <li><strong>Tip:</strong> Learn the word "Apotheke" — the green cross ➕ sign marks every pharmacy</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Life -->
+  <section class="section-block" id="social">
+    <div class="container">
+      <span class="section-label reveal"><span class="dot"></span>Connect & Thrive</span>
+      <h2 class="section-title reveal">Social Life & Integration</h2>
+      <p class="section-subtitle reveal">Making friends and building a community is the key to a happy experience
+        abroad.</p>
+
+      <div class="info-grid">
+        <div class="info-card reveal">
+          <div class="card-header">
+            <div class="icon-circle" style="background: rgba(6,182,212,0.15);">🤝</div>
+            <h4>Meet People</h4>
+          </div>
+          <ul>
+            <li><strong>Buddy Program:</strong> Get paired with a local student who helps you settle in</li>
+            <li><strong>ESN Magdeburg:</strong> Erasmus Student Network organizes events, trips, and parties</li>
+            <li><strong>International Office:</strong> Welcome events, cultural evenings, and workshops</li>
+            <li><strong>Tandem Partners:</strong> Language exchange — you teach your language, they teach German</li>
+            <li><strong>Facebook Groups:</strong> "Internationale Studierende Magdeburg", "Magdeburg Expats"</li>
+          </ul>
+        </div>
+
+        <div class="info-card reveal reveal-delay-1">
+          <div class="card-header">
+            <div class="icon-circle" style="background: rgba(139,92,246,0.15);">🎉</div>
+            <h4>Things to Do</h4>
+          </div>
+          <ul>
+            <li><strong>Hasselbachplatz:</strong> The student nightlife hub — bars, cafes, and restaurants</li>
+            <li><strong>Hochschulsport:</strong> University sports — football, volleyball, climbing, yoga, and 50+
+              activities</li>
+            <li><strong>Cultural venues:</strong> Theater Magdeburg, Kunstmuseum, Elbphilharmonie events</li>
+            <li><strong>Elbauenpark:</strong> Beautiful park with the Millennium Tower — great for jogging and picnics
+            </li>
+            <li><strong>Flea markets:</strong> Weekend markets for bargains, vintage items, and quirky finds</li>
+          </ul>
+        </div>
+
+        <div class="info-card reveal reveal-delay-2">
+          <div class="card-header">
+            <div class="icon-circle" style="background: rgba(245,158,11,0.15);">🗣️</div>
+            <h4>Learning German</h4>
+          </div>
+          <ul>
+            <li><strong>Sprachenzentrum:</strong> Free or subsidized German courses at the university</li>
+            <li><strong>VHS Magdeburg:</strong> Volkshochschule offers affordable German classes (A1-C1)</li>
+            <li><strong>Key phrases:</strong> "Entschuldigung" (excuse me), "Ich verstehe nicht" (I don't understand)
+            </li>
+            <li><strong>Apps:</strong> Duolingo, Babbel, Anki for vocabulary</li>
+            <li><strong>Real practice:</strong> Try ordering in German at the bakery — locals appreciate the effort!
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="alert-box info reveal" style="margin-top: var(--space-md);">
+        <span class="alert-icon">ℹ️</span>
+        <div class="alert-content">
+          <h4>Cultural Tips</h4>
+          <p>Germans value punctuality — being on time means being 5 minutes early. Separate your trash (recycling is
+            taken seriously!). Always say "Hallo" when entering a shop and "Tschüss" when leaving. Don't jaywalk — even
+            locals will judge you!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Useful Apps -->
+  <section class="section-block" id="apps">
+    <div class="container">
+      <span class="section-label reveal"><span class="dot"></span>Digital Toolkit</span>
+      <h2 class="section-title reveal">Must-Have Apps & Websites</h2>
+      <p class="section-subtitle reveal">These tools will make your life in Germany infinitely easier.</p>
+
+      <div class="apps-grid">
+        <div class="app-card reveal">
+          <div class="app-icon" style="background: rgba(59,130,246,0.15);">🗺️</div>
+          <div>
+            <div class="app-name">Google Maps</div>
+            <div class="app-desc">Navigation & transit</div>
+          </div>
+        </div>
+        <div class="app-card reveal reveal-delay-1">
+          <div class="app-icon" style="background: rgba(245,158,11,0.15);">🚋</div>
+          <div>
+            <div class="app-name">MVB App</div>
+            <div class="app-desc">Magdeburg tram & bus</div>
+          </div>
+        </div>
+        <div class="app-card reveal reveal-delay-2">
+          <div class="app-icon" style="background: rgba(16,185,129,0.15);">🚆</div>
+          <div>
+            <div class="app-name">DB Navigator</div>
+            <div class="app-desc">Train schedules & tickets</div>
+          </div>
+        </div>
+        <div class="app-card reveal reveal-delay-3">
+          <div class="app-icon" style="background: rgba(236,72,153,0.15);">💬</div>
+          <div>
+            <div class="app-name">WhatsApp</div>
+            <div class="app-desc">Everyone uses it here!</div>
+          </div>
+        </div>
+        <div class="app-card reveal">
+          <div class="app-icon" style="background: rgba(139,92,246,0.15);">📚</div>
+          <div>
+            <div class="app-name">DeepL / Google Translate</div>
+            <div class="app-desc">Translation (DeepL is better!)</div>
+          </div>
+        </div>
+        <div class="app-card reveal reveal-delay-1">
+          <div class="app-icon" style="background: rgba(249,115,22,0.15);">🏠</div>
+          <div>
+            <div class="app-name">WG-Gesucht</div>
+            <div class="app-desc">Find shared apartments</div>
+          </div>
+        </div>
+        <div class="app-card reveal reveal-delay-2">
+          <div class="app-icon" style="background: rgba(6,182,212,0.15);">🛍️</div>
+          <div>
+            <div class="app-name">eBay Kleinanzeigen</div>
+            <div class="app-desc">Used items marketplace</div>
+          </div>
+        </div>
+        <div class="app-card reveal reveal-delay-3">
+          <div class="app-icon" style="background: rgba(16,185,129,0.15);">💶</div>
+          <div>
+            <div class="app-name">Wise / Revolut</div>
+            <div class="app-desc">International transfers</div>
+          </div>
+        </div>
+        <div class="app-card reveal">
+          <div class="app-icon" style="background: rgba(245,158,11,0.15);">📋</div>
+          <div>
+            <div class="app-name">Too Good To Go</div>
+            <div class="app-desc">Rescue food, save money</div>
+          </div>
+        </div>
+        <div class="app-card reveal reveal-delay-1">
+          <div class="app-icon" style="background: rgba(239,68,68,0.15);">👨‍⚕️</div>
+          <div>
+            <div class="app-name">Doctolib</div>
+            <div class="app-desc">Book doctor appointments</div>
+          </div>
+        </div>
+        <div class="app-card reveal reveal-delay-2">
+          <div class="app-icon" style="background: rgba(59,130,246,0.15);">🚌</div>
+          <div>
+            <div class="app-name">FlixBus</div>
+            <div class="app-desc">Cheap intercity buses</div>
+          </div>
+        </div>
+        <div class="app-card reveal reveal-delay-3">
+          <div class="app-icon" style="background: rgba(167,139,250,0.15);">🗣️</div>
+          <div>
+            <div class="app-name">Duolingo</div>
+            <div class="app-desc">Learn German on the go</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Checklist -->
+  <section class="checklist-section" id="checklist">
+    <div class="container">
+      <span class="section-label reveal"><span class="dot"></span>Track Your Progress</span>
+      <h2 class="section-title reveal">First Month Checklist</h2>
+      <p class="section-subtitle reveal">Click each item as you complete it. Your progress is saved automatically.</p>
+
+      <div class="checklist-container">
+        <!-- Before Arrival -->
+        <div class="checklist-group reveal">
+          <div class="checklist-group-title">✈️ Before Arrival</div>
+          <div class="checklist-item" data-id="visa">
+            <div class="check-box"></div>
+            <div class="check-content">
+              <div class="check-label">Apply for student visa (non-EU students)</div>
+              <div class="check-desc">Start at least 3 months before departure at the German embassy.</div>
+            </div>
+          </div>
+          <div class="checklist-item" data-id="insurance">
+            <div class="check-box"></div>
+            <div class="check-content">
+              <div class="check-label">Arrange health insurance</div>
+              <div class="check-desc">Apply for TK, AOK, or Barmer online before arriving.</div>
+            </div>
+          </div>
+          <div class="checklist-item" data-id="blocked">
+            <div class="check-box"></div>
+            <div class="check-content">
+              <div class="check-label">Set up blocked account (if required)</div>
+              <div class="check-desc">Expatrio or Fintiba — need proof of €11,208/year.</div>
+            </div>
+          </div>
+          <div class="checklist-item" data-id="housing-book">
+            <div class="check-box"></div>
+            <div class="check-content">
+              <div class="check-label">Secure accommodation</div>
+              <div class="check-desc">Apply for Studentenwerk dorm or find a WG/apartment.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Week 1 -->
+        <div class="checklist-group reveal">
+          <div class="checklist-group-title">📝 Week 1 — Critical Tasks</div>
+          <div class="checklist-item" data-id="anmeldung">
+            <div class="check-box"></div>
+            <div class="check-content">
+              <div class="check-label">Complete Anmeldung (city registration)</div>
+              <div class="check-desc">Bürgerbüro, Alter Markt 6 — within 14 days of moving in.</div>
+            </div>
+          </div>
+          <div class="checklist-item" data-id="bank">
+            <div class="check-box"></div>
+            <div class="check-content">
+              <div class="check-label">Open German bank account</div>
+              <div class="check-desc">Sparkasse, Deutsche Bank, or online (N26, Vivid).</div>
+            </div>
+          </div>
+          <div class="checklist-item" data-id="sim">
+            <div class="check-box"></div>
+            <div class="check-content">
+              <div class="check-label">Get a German SIM card</div>
+              <div class="check-desc">Aldi Talk, Lidl Connect, or O2 — need passport for activation.</div>
+            </div>
+          </div>
+          <div class="checklist-item" data-id="enroll">
+            <div class="check-box"></div>
+            <div class="check-content">
+              <div class="check-label">Complete university enrollment</div>
+              <div class="check-desc">Get student ID, semester ticket, and campus credentials.</div>
+            </div>
+          </div>
+          <div class="checklist-item" data-id="health-activate">
+            <div class="check-box"></div>
+            <div class="check-content">
+              <div class="check-label">Activate/confirm health insurance</div>
+              <div class="check-desc">Submit proof to the university's Studierendensekretariat.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Week 2 -->
+        <div class="checklist-group reveal">
+          <div class="checklist-group-title">🏡 Week 2 — Settling In</div>
+          <div class="checklist-item" data-id="transport-learn">
+            <div class="check-box"></div>
+            <div class="check-content">
+              <div class="check-label">Learn the tram/bus system</div>
+              <div class="check-desc">Download the MVB app and learn your key routes.</div>
+            </div>
+          </div>
+          <div class="checklist-item" data-id="grocery">
+            <div class="check-box"></div>
+            <div class="check-content">
+              <div class="check-label">Find nearby supermarkets</div>
+              <div class="check-desc">Locate the nearest Aldi, Lidl, REWE, and any Asian/international stores.</div>
+            </div>
+          </div>
+          <div class="checklist-item" data-id="mensa">
+            <div class="check-box"></div>
+            <div class="check-content">
+              <div class="check-label">Try the Mensa</div>
+              <div class="check-desc">Load your student ID card and enjoy a cheap hot meal!</div>
+            </div>
+          </div>
+          <div class="checklist-item" data-id="library">
+            <div class="check-box"></div>
+            <div class="check-content">
+              <div class="check-label">Get a library card</div>
+              <div class="check-desc">University library (UB) — great study spaces and free resources.</div>
+            </div>
+          </div>
+          <div class="checklist-item" data-id="explore">
+            <div class="check-box"></div>
+            <div class="check-content">
+              <div class="check-label">Explore the city center</div>
+              <div class="check-desc">Dom, Alter Markt, Elbe river promenade, Grüne Zitadelle.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Week 3-4 -->
+        <div class="checklist-group reveal">
+          <div class="checklist-group-title">🚀 Weeks 3-4 — Thriving</div>
+          <div class="checklist-item" data-id="buddy">
+            <div class="check-box"></div>
+            <div class="check-content">
+              <div class="check-label">Join the Buddy Program or ESN</div>
+              <div class="check-desc">Build your social circle with fellow international students.</div>
+            </div>
+          </div>
+          <div class="checklist-item" data-id="german">
+            <div class="check-box"></div>
+            <div class="check-content">
+              <div class="check-label">Sign up for German language course</div>
+              <div class="check-desc">Sprachenzentrum or VHS Magdeburg — start learning ASAP!</div>
+            </div>
+          </div>
+          <div class="checklist-item" data-id="sport">
+            <div class="check-box"></div>
+            <div class="check-content">
+              <div class="check-label">Register for Hochschulsport</div>
+              <div class="check-desc">University sports — 50+ activities from yoga to football.</div>
+            </div>
+          </div>
+          <div class="checklist-item" data-id="residence">
+            <div class="check-box"></div>
+            <div class="check-content">
+              <div class="check-label">Apply for residence permit (non-EU)</div>
+              <div class="check-desc">Ausländerbehörde — book appointment early, bring all documents.</div>
+            </div>
+          </div>
+          <div class="checklist-item" data-id="liability">
+            <div class="check-box"></div>
+            <div class="check-content">
+              <div class="check-label">Get liability insurance</div>
+              <div class="check-desc">Haftpflichtversicherung — from €3/month, covers accidental damages.</div>
+            </div>
+          </div>
+          <div class="checklist-item" data-id="rundfunk">
+            <div class="check-box"></div>
+            <div class="check-content">
+              <div class="check-label">Register for Rundfunkbeitrag</div>
+              <div class="check-desc">TV/radio tax — €18.36/month per household. Apply for exemption if eligible (BAföG
+                recipients).</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: var(--space-lg);" class="reveal">
+        <div style="color: var(--clr-text-muted); font-size: var(--fs-small);">
+          Progress: <span id="checklistProgress" style="color: var(--clr-accent); font-weight: 700;">0</span> / <span
+            id="checklistTotal">20</span> completed
+        </div>
+        <div
+          style="margin-top: var(--space-xs); height: 6px; background: var(--clr-glass); border-radius: 3px; max-width: 400px; margin-inline: auto;">
+          <div id="checklistBar"
+            style="height: 100%; width: 0%; background: linear-gradient(90deg, var(--clr-accent), #34d399); border-radius: 3px; transition: width 0.4s ease;">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section-block" id="faq">
+    <div class="container">
+      <span class="section-label reveal"><span class="dot"></span>Common Questions</span>
+      <h2 class="section-title reveal">Frequently Asked Questions</h2>
+      <p class="section-subtitle reveal">Quick answers to the things every newcomer wonders about.</p>
+
+      <div class="accordion">
+        <div class="accordion-item reveal">
+          <button class="accordion-header">
+            <span>Do I need to speak German to survive in Magdeburg?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-body">
+            <div class="accordion-body-inner">
+              Not necessarily — many programs at OvGU and Hochschule Magdeburg-Stendal are in English, and younger
+              people usually speak English well. However, daily life (bureaucracy, supermarkets, doctors) is much easier
+              with basic German. Start learning from day one! Even simple phrases like "Ich hätte gerne..." (I would
+              like...) make a huge difference.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item reveal">
+          <button class="accordion-header">
+            <span>How cold does it get in winter?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-body">
+            <div class="accordion-body-inner">
+              Magdeburg winters can be harsh — expect temperatures between -5°C to 5°C from December to February, with
+              occasional snow. Invest in a warm winter jacket, thermal layers, and waterproof boots. The good news: all
+              buildings and trams are well-heated, and the winter atmosphere with Christmas markets is magical!
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item reveal">
+          <button class="accordion-header">
+            <span>Can I work as an international student?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-body">
+            <div class="accordion-body-inner">
+              Yes! Non-EU students can work 120 full days or 240 half days per year without additional permits. HiWi
+              (student research assistant) positions at the university are ideal — they're relevant to your studies and
+              typically pay €12-15/hour. Check job boards at the Career Service, university website, and Studentenwerk.
+              Werkstudent positions at local companies are also a great option.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item reveal">
+          <button class="accordion-header">
+            <span>Is Magdeburg safe for international students?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-body">
+            <div class="accordion-body-inner">
+              Generally, yes — Magdeburg is a safe city. The university areas (Universitätsplatz, Herrenkrug) and city
+              center are well-maintained and well-lit. Standard precautions apply: lock your bike, don't leave
+              belongings unattended, and be aware of your surroundings at night. The university's International Office
+              and local police are supportive resources if you ever feel unsafe.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item reveal">
+          <button class="accordion-header">
+            <span>What's the Deutschlandticket and can students get it?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-body">
+            <div class="accordion-body-inner">
+              The Deutschlandticket (€49/month) allows unlimited travel on all local and regional public transport
+              across Germany. As a student, your semester ticket already covers Magdeburg and Sachsen-Anhalt regional
+              trains. If you travel frequently to other states, the Deutschlandticket upgrade is worth it. Check with
+              your university's AStA for student discount options.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item reveal">
+          <button class="accordion-header">
+            <span>Where can I find halal/kosher/vegetarian food?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-body">
+            <div class="accordion-body-inner">
+              <strong>Halal:</strong> Turkish and Arabic shops around Hasselbachplatz and Breiter Weg sell halal meat.
+              Many Döner shops serve halal. <strong>Vegetarian/Vegan:</strong> The Mensa labels all meals with dietary
+              info and always has veggie options. REWE and Edeka have extensive organic/vegan sections.
+              <strong>Kosher:</strong> Limited options — check the Jewish community center (Jüdische Gemeinde) for
+              guidance. International stores are your best bet for specialty ingredients.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item reveal">
+          <button class="accordion-header">
+            <span>How do I get my mail / receive packages?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-body">
+            <div class="accordion-body-inner">
+              Make sure your name is on the mailbox (Briefkasten) — mail without a matching name will be returned! For
+              packages, DHL is the most common carrier. If you're not home, they'll leave a notice
+              (Benachrichtigungskarte) and you can pick up the package at the nearest Paketshop or Packstation. Set up a
+              DHL account (Post & DHL app) to redirect deliveries to a convenient pickup point.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Emergency Section -->
+  <section class="emergency-section" id="emergency">
+    <div class="container">
+      <span class="section-label reveal"><span class="dot"></span>Stay Safe</span>
+      <h2 class="section-title reveal">Emergency Contacts</h2>
+      <p class="section-subtitle reveal">Save these numbers in your phone right now. They could save your life.</p>
+
+      <div class="emergency-grid">
+        <div class="emergency-card reveal">
+          <span style="font-size: 2.5rem;">🚨</span>
+          <div class="emergency-number">112</div>
+          <div class="em-label">Emergency (Fire & Ambulance)</div>
+          <div class="em-desc">Free call, works from any phone. Operators speak English.</div>
+        </div>
+        <div class="emergency-card reveal reveal-delay-1">
+          <span style="font-size: 2.5rem;">🚔</span>
+          <div class="emergency-number">110</div>
+          <div class="em-label">Police</div>
+          <div class="em-desc">For crimes, accidents, or emergencies requiring police.</div>
+        </div>
+        <div class="emergency-card reveal reveal-delay-2">
+          <span style="font-size: 2.5rem;">🏥</span>
+          <div class="emergency-number">116 117</div>
+          <div class="em-label">On-Call Doctor Service</div>
+          <div class="em-desc">Non-emergency medical help outside office hours.</div>
+        </div>
+        <div class="emergency-card reveal reveal-delay-3">
+          <span style="font-size: 2.5rem;">☎️</span>
+          <div class="emergency-number">0800 111 0111</div>
+          <div class="em-label">Crisis Helpline (Free)</div>
+          <div class="em-desc">24/7 emotional support. Also available in English.</div>
+        </div>
+      </div>
+
+      <div class="alert-box info reveal" style="margin-top: var(--space-xl);">
+        <span class="alert-icon">🏫</span>
+        <div class="alert-content">
+          <h4>University Emergency Contacts</h4>
+          <p><strong>OvGU International Office:</strong> internationales@ovgu.de | +49 391 67-18515<br />
+            <strong>Psychological Counseling:</strong> Studentenwerk Magdeburg offers free confidential counseling in
+            German and English.<br />
+            <strong>University Hospital:</strong> Universitätsklinikum Magdeburg, Leipziger Str. 44 — 24/7 emergency
+            room.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>🎓 MD Guide</h3>
+          <p>Your comprehensive survival guide for starting a new life as an international student in Magdeburg,
+            Germany. Created with ❤️ for the international student community.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Sections</h4>
+          <ul>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#timeline">Timeline</a></li>
+            <li><a href="#essentials">Registration</a></li>
+            <li><a href="#finance">Finance</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Living</h4>
+          <ul>
+            <li><a href="#housing">Housing</a></li>
+            <li><a href="#transport">Transport</a></li>
+            <li><a href="#food">Food</a></li>
+            <li><a href="#health">Healthcare</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#checklist">Checklist</a></li>
+            <li><a href="#apps">Apps</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#emergency">Emergency</a></li>
+            <li><a href="credits.html">Credits & Sources</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Magdeburg Student Guide. Made for international students, by international students.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
